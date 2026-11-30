@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MedViTV2: Input-Adaptive Local–Global Feature Routing for Robust Medical Computer Vision
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://python.org)
@@ -162,3 +163,8 @@ Access the interactive web studio at `http://localhost:5173`.
 | **Model D (Proposed Adaptive)** | Generic Head | **82.53%** | **79.70%** | **87.28%** | 95.90% | **60.26%** | **89.96%** | `checkpoints/medvitv2_adaptive_pneumoniamnist_best.pth` |
 
 *Note: Pre-experimental design target matrices previously shown in mock templates were architectural place-holders and are superseded by genuine empirical evaluations above.*
+=======
+# Medclone
+
+Repository initialized. Project source will be added in the next push.
+>>>>>>> 3e1cdf753f796af23fe75636fd4745b54028cc05
