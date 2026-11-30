@@ -1,0 +1,51 @@
+{
+  "dataset": "retinamnist",
+  "quality_metrics": {
+    "clean_mean_laplacian_variance": 0.061641,
+    "degraded_mean_laplacian_variance": 0.06139,
+    "clean_mean_fft_hfer": 8e-05,
+    "degraded_mean_fft_hfer": 5.4e-05
+  },
+  "stage_shifts": {
+    "stage_1": {
+      "clean_mean_alpha": 0.5004,
+      "degraded_mean_alpha": 0.5004,
+      "mean_delta_alpha": 1e-06,
+      "std_delta_alpha": 2e-06,
+      "median_delta_alpha": 0.0,
+      "pct_shifted_to_global": 41.0,
+      "min_delta_alpha": -3e-06,
+      "max_delta_alpha": 5e-06
+    },
+    "stage_2": {
+      "clean_mean_alpha": 0.4988,
+      "degraded_mean_alpha": 0.4988,
+      "mean_delta_alpha": 0.0,
+      "std_delta_alpha": 6e-06,
+      "median_delta_alpha": 0.0,
+      "pct_shifted_to_global": 48.0,
+      "min_delta_alpha": -1.4e-05,
+      "max_delta_alpha": 2e-05
+    },
+    "stage_3": {
+      "clean_mean_alpha": 0.5011,
+      "degraded_mean_alpha": 0.5011,
+      "mean_delta_alpha": -0.0,
+      "std_delta_alpha": 3e-06,
+      "median_delta_alpha": 0.0,
+      "pct_shifted_to_global": 47.0,
+      "min_delta_alpha": -1.4e-05,
+      "max_delta_alpha": 9e-06
+    },
+    "stage_4": {
+      "clean_mean_alpha": 0.5012,
+      "degraded_mean_alpha": 0.5012,
+      "mean_delta_alpha": 3e-06,
+      "std_delta_alpha": 3e-06,
+      "median_delta_alpha": 2e-06,
+      "pct_shifted_to_global": 25.0,
+      "min_delta_alpha": -4e-06,
+      "max_delta_alpha": 1.2e-05
+    }
+  }
+}

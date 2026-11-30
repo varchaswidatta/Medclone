@@ -1,0 +1,53 @@
+{
+  "dataset": "canine_thoracic_xray",
+  "domain": "Veterinary Thoracic Radiography",
+  "species": "Canine (Canis lupus familiaris)",
+  "quality_metrics": {
+    "clean_mean_laplacian_variance": 0.070355,
+    "degraded_mean_laplacian_variance": 0.026941,
+    "clean_mean_fft_hfer": 0.010712,
+    "degraded_mean_fft_hfer": 0.004035
+  },
+  "stage_shifts": {
+    "stage_1": {
+      "clean_mean_alpha": 0.5017,
+      "degraded_mean_alpha": 0.5016,
+      "mean_delta_alpha": -2.34165e-05,
+      "std_delta_alpha": 1.85827e-05,
+      "median_delta_alpha": -2.34246e-05,
+      "pct_shifted_to_global": 96.48,
+      "min_delta_alpha": -8.49962e-05,
+      "max_delta_alpha": 8.37445e-05
+    },
+    "stage_2": {
+      "clean_mean_alpha": 0.499,
+      "degraded_mean_alpha": 0.4991,
+      "mean_delta_alpha": 0.000115441,
+      "std_delta_alpha": 5.48463e-05,
+      "median_delta_alpha": 0.000119627,
+      "pct_shifted_to_global": 1.51,
+      "min_delta_alpha": -2.0951e-05,
+      "max_delta_alpha": 0.000267208
+    },
+    "stage_3": {
+      "clean_mean_alpha": 0.5003,
+      "degraded_mean_alpha": 0.5004,
+      "mean_delta_alpha": 6.39297e-05,
+      "std_delta_alpha": 2.46789e-05,
+      "median_delta_alpha": 6.10948e-05,
+      "pct_shifted_to_global": 0.0,
+      "min_delta_alpha": 1.18017e-05,
+      "max_delta_alpha": 0.000149786
+    },
+    "stage_4": {
+      "clean_mean_alpha": 0.5012,
+      "degraded_mean_alpha": 0.5012,
+      "mean_delta_alpha": 9.48523e-06,
+      "std_delta_alpha": 5.33066e-06,
+      "median_delta_alpha": 8.82149e-06,
+      "pct_shifted_to_global": 3.02,
+      "min_delta_alpha": -4.82798e-06,
+      "max_delta_alpha": 2.5332e-05
+    }
+  }
+}

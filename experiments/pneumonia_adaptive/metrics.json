@@ -1,0 +1,57 @@
+{
+  "accuracy": 82.53,
+  "macro_f1": 79.7,
+  "binary_f1": 87.28,
+  "sensitivity": 95.9,
+  "specificity": 60.26,
+  "roc_auc": 89.96,
+  "total_samples": 624,
+  "confusion_matrix": [
+    [
+      141,
+      93
+    ],
+    [
+      16,
+      374
+    ]
+  ],
+  "routing_telemetry": {
+    "stage_1": {
+      "mean_alpha": 0.5012,
+      "std_alpha": 0.0007,
+      "mean_beta": 0.4988,
+      "std_beta": 0.0007,
+      "min_alpha": 0.4996,
+      "max_alpha": 0.5028,
+      "sum_check_passed": true
+    },
+    "stage_2": {
+      "mean_alpha": 0.5014,
+      "std_alpha": 0.0004,
+      "mean_beta": 0.4986,
+      "std_beta": 0.0004,
+      "min_alpha": 0.5007,
+      "max_alpha": 0.5025,
+      "sum_check_passed": true
+    },
+    "stage_3": {
+      "mean_alpha": 0.5049,
+      "std_alpha": 0.0009,
+      "mean_beta": 0.4951,
+      "std_beta": 0.0009,
+      "min_alpha": 0.5016,
+      "max_alpha": 0.5064,
+      "sum_check_passed": true
+    },
+    "stage_4": {
+      "mean_alpha": 0.5032,
+      "std_alpha": 0.0004,
+      "mean_beta": 0.4968,
+      "std_beta": 0.0004,
+      "min_alpha": 0.5022,
+      "max_alpha": 0.5038,
+      "sum_check_passed": true
+    }
+  }
+}

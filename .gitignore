@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Clinical databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Datasets and generated data
+data/
+datasets/
+storage/
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.safetensors
+
+# Training outputs
+runs/
+outputs/
+logs/
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db

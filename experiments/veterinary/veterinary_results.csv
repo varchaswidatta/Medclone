@@ -1,0 +1,6 @@
+Metric,Model A Baseline,Model D Adaptive,Delta Improvement
+Accuracy (%),59.8,59.3,-0.50%
+Macro-F1 (%),30.45,31.82,+1.37%
+ROC-AUC (%),73.99,71.95,-2.04%
+Sensitivity (%),36.51,37.23,+0.72%
+Parameters,7082960,7175656,+1.31%

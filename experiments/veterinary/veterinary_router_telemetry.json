@@ -1,0 +1,94 @@
+{
+  "stage_1": {
+    "mean_alpha": 0.5017,
+    "std_alpha": 0.0001,
+    "median_alpha": 0.5017,
+    "min_alpha": 0.5014,
+    "max_alpha": 0.5019,
+    "mean_beta": 0.4983,
+    "std_beta": 0.0001,
+    "median_beta": 0.4983,
+    "routing_entropy": 0.6931,
+    "percentiles_alpha": {
+      "p10": 0.5016,
+      "p25": 0.5016,
+      "p50": 0.5017,
+      "p75": 0.5017,
+      "p90": 0.5017
+    },
+    "frac_alpha_gt_0_6": 0.0,
+    "frac_alpha_gt_0_7": 0.0,
+    "frac_alpha_lt_0_4": 0.0,
+    "frac_alpha_lt_0_3": 0.0,
+    "sum_check_passed": true
+  },
+  "stage_2": {
+    "mean_alpha": 0.499,
+    "std_alpha": 0.0003,
+    "median_alpha": 0.4989,
+    "min_alpha": 0.4985,
+    "max_alpha": 0.4999,
+    "mean_beta": 0.501,
+    "std_beta": 0.0003,
+    "median_beta": 0.5011,
+    "routing_entropy": 0.6931,
+    "percentiles_alpha": {
+      "p10": 0.4987,
+      "p25": 0.4988,
+      "p50": 0.4989,
+      "p75": 0.4991,
+      "p90": 0.4994
+    },
+    "frac_alpha_gt_0_6": 0.0,
+    "frac_alpha_gt_0_7": 0.0,
+    "frac_alpha_lt_0_4": 0.0,
+    "frac_alpha_lt_0_3": 0.0,
+    "sum_check_passed": true
+  },
+  "stage_3": {
+    "mean_alpha": 0.5003,
+    "std_alpha": 0.0001,
+    "median_alpha": 0.5003,
+    "min_alpha": 0.5,
+    "max_alpha": 0.5005,
+    "mean_beta": 0.4997,
+    "std_beta": 0.0001,
+    "median_beta": 0.4997,
+    "routing_entropy": 0.6931,
+    "percentiles_alpha": {
+      "p10": 0.5003,
+      "p25": 0.5003,
+      "p50": 0.5003,
+      "p75": 0.5004,
+      "p90": 0.5004
+    },
+    "frac_alpha_gt_0_6": 0.0,
+    "frac_alpha_gt_0_7": 0.0,
+    "frac_alpha_lt_0_4": 0.0,
+    "frac_alpha_lt_0_3": 0.0,
+    "sum_check_passed": true
+  },
+  "stage_4": {
+    "mean_alpha": 0.5012,
+    "std_alpha": 0.0,
+    "median_alpha": 0.5012,
+    "min_alpha": 0.5011,
+    "max_alpha": 0.5013,
+    "mean_beta": 0.4988,
+    "std_beta": 0.0,
+    "median_beta": 0.4988,
+    "routing_entropy": 0.6931,
+    "percentiles_alpha": {
+      "p10": 0.5012,
+      "p25": 0.5012,
+      "p50": 0.5012,
+      "p75": 0.5013,
+      "p90": 0.5013
+    },
+    "frac_alpha_gt_0_6": 0.0,
+    "frac_alpha_gt_0_7": 0.0,
+    "frac_alpha_lt_0_4": 0.0,
+    "frac_alpha_lt_0_3": 0.0,
+    "sum_check_passed": true
+  }
+}

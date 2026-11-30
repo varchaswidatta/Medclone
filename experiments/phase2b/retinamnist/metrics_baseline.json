@@ -1,0 +1,58 @@
+{
+  "task": "single-label",
+  "accuracy": 49.5,
+  "macro_f1": 23.01,
+  "binary_f1": 23.01,
+  "per_class_f1": {
+    "class_0": 72.99,
+    "class_1": 0.0,
+    "class_2": 37.17,
+    "class_3": 4.88,
+    "class_4": 0.0
+  },
+  "sensitivity": 27.53,
+  "specificity": 0.0,
+  "roc_auc": 72.23,
+  "eval_loss": 0.0,
+  "total_samples": 200,
+  "confusion_matrix": [
+    [
+      77,
+      0,
+      15,
+      2,
+      0
+    ],
+    [
+      18,
+      0,
+      7,
+      2,
+      0
+    ],
+    [
+      15,
+      0,
+      21,
+      4,
+      0
+    ],
+    [
+      4,
+      0,
+      26,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      4,
+      1,
+      0
+    ]
+  ],
+  "train_time_sec": 222.6,
+  "eval_time_sec": 20.5,
+  "checkpoint_path": "./checkpoints\\phase2b\\retinamnist\\medvitv2_baseline_retinamnist_best.pth"
+}

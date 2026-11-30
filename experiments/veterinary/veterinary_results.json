@@ -1,0 +1,173 @@
+{
+  "dataset": "canine_thoracic_xray",
+  "domain": "Veterinary Thoracic Radiography",
+  "species": "Canine (Canis lupus familiaris)",
+  "task": "3-class classification",
+  "classes": {
+    "0": "Normal",
+    "1": "Cardiomegaly",
+    "2": "Microcardia"
+  },
+  "samples_train": 692,
+  "samples_val": 98,
+  "samples_test": 199,
+  "model_a_baseline": {
+    "accuracy": 59.8,
+    "macro_f1": 30.45,
+    "roc_auc": 73.99,
+    "sensitivity": 36.51,
+    "parameters": 7082960,
+    "per_class_f1": {
+      "class_0": 74.68,
+      "class_1": 0.0,
+      "class_2": 16.67
+    },
+    "confusion_matrix": [
+      [
+        115,
+        0,
+        0
+      ],
+      [
+        40,
+        0,
+        2
+      ],
+      [
+        38,
+        0,
+        4
+      ]
+    ]
+  },
+  "model_d_adaptive": {
+    "accuracy": 59.3,
+    "macro_f1": 31.82,
+    "roc_auc": 71.95,
+    "sensitivity": 37.23,
+    "parameters": 7175656,
+    "per_class_f1": {
+      "class_0": 76.71,
+      "class_1": 18.75,
+      "class_2": 0.0
+    },
+    "confusion_matrix": [
+      [
+        112,
+        3,
+        0
+      ],
+      [
+        36,
+        6,
+        0
+      ],
+      [
+        29,
+        13,
+        0
+      ]
+    ],
+    "router_telemetry": {
+      "stage_1": {
+        "mean_alpha": 0.5017,
+        "std_alpha": 0.0001,
+        "median_alpha": 0.5017,
+        "min_alpha": 0.5014,
+        "max_alpha": 0.5019,
+        "mean_beta": 0.4983,
+        "std_beta": 0.0001,
+        "median_beta": 0.4983,
+        "routing_entropy": 0.6931,
+        "percentiles_alpha": {
+          "p10": 0.5016,
+          "p25": 0.5016,
+          "p50": 0.5017,
+          "p75": 0.5017,
+          "p90": 0.5017
+        },
+        "frac_alpha_gt_0_6": 0.0,
+        "frac_alpha_gt_0_7": 0.0,
+        "frac_alpha_lt_0_4": 0.0,
+        "frac_alpha_lt_0_3": 0.0,
+        "sum_check_passed": true
+      },
+      "stage_2": {
+        "mean_alpha": 0.499,
+        "std_alpha": 0.0003,
+        "median_alpha": 0.4989,
+        "min_alpha": 0.4985,
+        "max_alpha": 0.4999,
+        "mean_beta": 0.501,
+        "std_beta": 0.0003,
+        "median_beta": 0.5011,
+        "routing_entropy": 0.6931,
+        "percentiles_alpha": {
+          "p10": 0.4987,
+          "p25": 0.4988,
+          "p50": 0.4989,
+          "p75": 0.4991,
+          "p90": 0.4994
+        },
+        "frac_alpha_gt_0_6": 0.0,
+        "frac_alpha_gt_0_7": 0.0,
+        "frac_alpha_lt_0_4": 0.0,
+        "frac_alpha_lt_0_3": 0.0,
+        "sum_check_passed": true
+      },
+      "stage_3": {
+        "mean_alpha": 0.5003,
+        "std_alpha": 0.0001,
+        "median_alpha": 0.5003,
+        "min_alpha": 0.5,
+        "max_alpha": 0.5005,
+        "mean_beta": 0.4997,
+        "std_beta": 0.0001,
+        "median_beta": 0.4997,
+        "routing_entropy": 0.6931,
+        "percentiles_alpha": {
+          "p10": 0.5003,
+          "p25": 0.5003,
+          "p50": 0.5003,
+          "p75": 0.5004,
+          "p90": 0.5004
+        },
+        "frac_alpha_gt_0_6": 0.0,
+        "frac_alpha_gt_0_7": 0.0,
+        "frac_alpha_lt_0_4": 0.0,
+        "frac_alpha_lt_0_3": 0.0,
+        "sum_check_passed": true
+      },
+      "stage_4": {
+        "mean_alpha": 0.5012,
+        "std_alpha": 0.0,
+        "median_alpha": 0.5012,
+        "min_alpha": 0.5011,
+        "max_alpha": 0.5013,
+        "mean_beta": 0.4988,
+        "std_beta": 0.0,
+        "median_beta": 0.4988,
+        "routing_entropy": 0.6931,
+        "percentiles_alpha": {
+          "p10": 0.5012,
+          "p25": 0.5012,
+          "p50": 0.5012,
+          "p75": 0.5013,
+          "p90": 0.5013
+        },
+        "frac_alpha_gt_0_6": 0.0,
+        "frac_alpha_gt_0_7": 0.0,
+        "frac_alpha_lt_0_4": 0.0,
+        "frac_alpha_lt_0_3": 0.0,
+        "sum_check_passed": true
+      }
+    }
+  },
+  "improvements": {
+    "delta_accuracy": -0.5,
+    "delta_macro_f1": 1.37,
+    "delta_roc_auc": -2.04,
+    "delta_sensitivity": 0.72,
+    "parameter_overhead_pct": 1.31
+  }
+}

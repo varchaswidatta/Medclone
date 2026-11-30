@@ -1,0 +1,19 @@
+{
+  "accuracy": 79.65,
+  "macro_f1": 75.72,
+  "binary_f1": 85.49,
+  "sensitivity": 95.9,
+  "specificity": 52.56,
+  "roc_auc": 89.29,
+  "total_samples": 624,
+  "confusion_matrix": [
+    [
+      123,
+      111
+    ],
+    [
+      16,
+      374
+    ]
+  ]
+}

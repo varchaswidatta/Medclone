@@ -1,0 +1,171 @@
+{
+  "architecture_and_init": {
+    "stage_1": {
+      "dim": 32,
+      "d_deg": 16,
+      "input_features": 80,
+      "total_params": 7458,
+      "final_layer_weight_norm": 0.007215733174234629,
+      "final_layer_bias_norm": 0.0005098555702716112,
+      "is_zero_initialized": false,
+      "temperature": 1.0
+    },
+    "stage_2": {
+      "dim": 64,
+      "d_deg": 16,
+      "input_features": 144,
+      "total_params": 11554,
+      "final_layer_weight_norm": 0.00655826460570097,
+      "final_layer_bias_norm": 0.0010131103917956352,
+      "is_zero_initialized": false,
+      "temperature": 1.0
+    },
+    "stage_3": {
+      "dim": 128,
+      "d_deg": 16,
+      "input_features": 272,
+      "total_params": 19746,
+      "final_layer_weight_norm": 0.010226559825241566,
+      "final_layer_bias_norm": 0.0021473600063472986,
+      "is_zero_initialized": false,
+      "temperature": 1.0
+    },
+    "stage_4": {
+      "dim": 256,
+      "d_deg": 16,
+      "input_features": 528,
+      "total_params": 36130,
+      "final_layer_weight_norm": 0.006575573701411486,
+      "final_layer_bias_norm": 0.001396147650666535,
+      "is_zero_initialized": false,
+      "temperature": 1.0
+    }
+  },
+  "loss_breakdown": {
+    "loss_cls": 0.536415696144104,
+    "loss_entropy": -0.6931273341178894,
+    "loss_consistency": 0.09177031368017197,
+    "loss_total": 0.5386614799499512
+  },
+  "gradient_flow": {
+    "stage_1": {
+      "mean_param_grad_norm": 0.03567270530038513,
+      "max_param_grad_norm": 0.1544743925333023,
+      "has_healthy_gradients": true
+    },
+    "stage_2": {
+      "mean_param_grad_norm": 0.002911554622642143,
+      "max_param_grad_norm": 0.01190444640815258,
+      "has_healthy_gradients": true
+    },
+    "stage_3": {
+      "mean_param_grad_norm": 0.0016507015543538728,
+      "max_param_grad_norm": 0.011760254390537739,
+      "has_healthy_gradients": true
+    },
+    "stage_4": {
+      "mean_param_grad_norm": 0.0019782004806074838,
+      "max_param_grad_norm": 0.010016193613409996,
+      "has_healthy_gradients": true
+    },
+    "quality_encoder": {
+      "mean_param_grad_norm": 0.0007781208465801896,
+      "max_param_grad_norm": 0.003349554492160678,
+      "has_healthy_gradients": true
+    },
+    "classification_head": {
+      "mean_param_grad_norm": 0.5180977258831263,
+      "max_param_grad_norm": 2.277594566345215
+    }
+  },
+  "quality_encoder_response": [
+    {
+      "severity": 0,
+      "mean_laplacian_variance": 0.0184,
+      "mean_fft_hfer": 0.0042,
+      "mean_d_norm": 3.9986
+    },
+    {
+      "severity": 1,
+      "mean_laplacian_variance": 0.0032,
+      "mean_fft_hfer": 0.0014,
+      "mean_d_norm": 4.0007
+    },
+    {
+      "severity": 2,
+      "mean_laplacian_variance": 0.0022,
+      "mean_fft_hfer": 0.001,
+      "mean_d_norm": 4.0007
+    },
+    {
+      "severity": 3,
+      "mean_laplacian_variance": 0.0019,
+      "mean_fft_hfer": 0.0008,
+      "mean_d_norm": 4.0006
+    },
+    {
+      "severity": 4,
+      "mean_laplacian_variance": 0.0018,
+      "mean_fft_hfer": 0.0007,
+      "mean_d_norm": 4.0006
+    }
+  ],
+  "routing_distribution": {
+    "stage_1": {
+      "count": 624,
+      "mean_alpha": 0.5013,
+      "std_alpha": 0.0008,
+      "min_alpha": 0.4997,
+      "max_alpha": 0.5027,
+      "median_alpha": 0.5014,
+      "p10_alpha": 0.5003,
+      "p90_alpha": 0.5023,
+      "frac_alpha_gt_0_55": 0.0,
+      "frac_alpha_lt_0_45": 0.0,
+      "frac_alpha_gt_0_60": 0.0,
+      "frac_alpha_lt_0_40": 0.0
+    },
+    "stage_2": {
+      "count": 624,
+      "mean_alpha": 0.5016,
+      "std_alpha": 0.0004,
+      "min_alpha": 0.5009,
+      "max_alpha": 0.5026,
+      "median_alpha": 0.5015,
+      "p10_alpha": 0.5011,
+      "p90_alpha": 0.5022,
+      "frac_alpha_gt_0_55": 0.0,
+      "frac_alpha_lt_0_45": 0.0,
+      "frac_alpha_gt_0_60": 0.0,
+      "frac_alpha_lt_0_40": 0.0
+    },
+    "stage_3": {
+      "count": 624,
+      "mean_alpha": 0.5046,
+      "std_alpha": 0.0009,
+      "min_alpha": 0.5015,
+      "max_alpha": 0.5061,
+      "median_alpha": 0.5047,
+      "p10_alpha": 0.5035,
+      "p90_alpha": 0.5056,
+      "frac_alpha_gt_0_55": 0.0,
+      "frac_alpha_lt_0_45": 0.0,
+      "frac_alpha_gt_0_60": 0.0,
+      "frac_alpha_lt_0_40": 0.0
+    },
+    "stage_4": {
+      "count": 624,
+      "mean_alpha": 0.5031,
+      "std_alpha": 0.0005,
+      "min_alpha": 0.5019,
+      "max_alpha": 0.5039,
+      "median_alpha": 0.5032,
+      "p10_alpha": 0.5024,
+      "p90_alpha": 0.5037,
+      "frac_alpha_gt_0_55": 0.0,
+      "frac_alpha_lt_0_45": 0.0,
+      "frac_alpha_gt_0_60": 0.0,
+      "frac_alpha_lt_0_40": 0.0
+    }
+  }
+}

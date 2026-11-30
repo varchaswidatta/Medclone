@@ -1,0 +1,299 @@
+{
+  "human": {
+    "0": {
+      "class_id": 0,
+      "diagnosis_name": "Normal / Healthy",
+      "anatomical_region": "Thoracic / Multi-Organ Physiology",
+      "severity_grade": "Normal",
+      "typical_causes": ["Unremarkable physiological baseline", "No focal consolidation, effusion, or mass lesion detected"],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Routine preventative screening as per age-matched clinical guidelines",
+        "Maintain baseline records for longitudinal comparison"
+      ]
+    },
+    "1": {
+      "class_id": 1,
+      "diagnosis_name": "Bacterial Pneumonia",
+      "anatomical_region": "Thoracic Cavity — Pulmonary Parenchyma / Lobar Alveoli",
+      "severity_grade": "Moderate to Severe",
+      "typical_causes": [
+        "Inhalation of pathogenic bacteria into lower respiratory tract",
+        "Aspiration of oropharyngeal secretions",
+        "Post-viral secondary bacterial superinfection"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Streptococcus pneumoniae (Pneumococcus)", "Haemophilus influenzae", "Klebsiella pneumoniae", "Staphylococcus aureus", "Pseudomonas aeruginosa"],
+        "viral": ["Co-infection with Influenza A/B possible"],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Sputum Gram stain and bacterial culture with antibiotic sensitivity testing",
+        "Empiric targeted antimicrobial therapy (e.g. beta-lactam + macrolide or respiratory fluoroquinolone)",
+        "Repeat posteroanterior chest radiograph in 4–6 weeks to verify radiographic resolution"
+      ]
+    },
+    "2": {
+      "class_id": 2,
+      "diagnosis_name": "Viral Pneumonia",
+      "anatomical_region": "Pulmonary Interstitium & Peribronchovascular Bundles",
+      "severity_grade": "Moderate",
+      "typical_causes": [
+        "Aerosol transmission of respiratory viral pathogens",
+        "Seasonal viral epidemic exposure",
+        "Immunocompromised predisposition"
+      ],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": ["Respiratory Syncytial Virus (RSV)", "Influenza A/B", "Adenovirus", "Human Metapneumovirus (hMPV)", "Parainfluenza Virus"],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Multiplex respiratory viral PCR panel",
+        "Supportive oxygenation and hydration management",
+        "Monitor for secondary bacterial superinfection"
+      ]
+    },
+    "3": {
+      "class_id": 3,
+      "diagnosis_name": "COVID-19 Bronchopneumonia",
+      "anatomical_region": "Bilateral Peripheral & Subpleural Lower Pulmonary Lobes",
+      "severity_grade": "Severe / Acute Respiratory Distress Risk",
+      "typical_causes": [
+        "SARS-CoV-2 viral spike glycoprotein binding to host ACE2 receptors",
+        "Immune dysregulation and cytokine storm with diffuse alveolar damage"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Secondary hospital-acquired pneumonia risk (e.g. Acinetobacter baumannii)"],
+        "viral": ["SARS-CoV-2 (Severe Acute Respiratory Syndrome Coronavirus 2)"],
+        "fungal": ["COVID-associated pulmonary aspergillosis (CAPA) / Mucormycosis in diabetic hosts"]
+      },
+      "recommended_followups": [
+        "SARS-CoV-2 RT-PCR confirmation and inflammatory biomarker panel (Ferritin, D-Dimer, CRP)",
+        "Pulse oximetry monitoring for silent hypoxia",
+        "Antiviral / corticosteroid protocol evaluation based on clinical stage"
+      ]
+    },
+    "4": {
+      "class_id": 4,
+      "diagnosis_name": "Pulmonary Tuberculosis",
+      "anatomical_region": "Apical and Posterior Segments of Upper Pulmonary Lobes",
+      "severity_grade": "High Chronic Severity / Contagious",
+      "typical_causes": [
+        "Airborne droplet transmission of acid-fast bacilli",
+        "Reactivation of latent mycobacterial granuloma under immunosuppression"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Mycobacterium tuberculosis (Acid-Fast Bacilli)", "Mycobacterium bovis (rare)"],
+        "viral": [],
+        "fungal": ["Secondary Mycetoma (Aspergillus fumigatus) inside pre-existing tuberculous cavities"]
+      },
+      "recommended_followups": [
+        "Sputum Acid-Fast Bacilli (AFB) smear and GeneXpert MTB/RIF molecular assay",
+        "Initiation of standard 4-drug Anti-Tubercular Therapy (ATT: RIF, INH, PZA, EMB)",
+        "Respiratory isolation and contact tracing protocols"
+      ]
+    },
+    "5": {
+      "class_id": 5,
+      "diagnosis_name": "Cardiomegaly",
+      "anatomical_region": "Mediastinum / Cardiac Silhouette & Ventricular Myocardium",
+      "severity_grade": "Moderate to High",
+      "typical_causes": [
+        "Hypertensive heart disease leading to left ventricular hypertrophy",
+        "Coronary artery disease and ischemic cardiomyopathy",
+        "Valvular stenosis/regurgitation or dilated cardiomyopathy"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Infective Endocarditis (Staphylococcus aureus, Streptococcus viridans)"],
+        "viral": ["Viral myocarditis (Coxsackievirus B, Parvovirus B19, Enterovirus)"],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Transthoracic Echocardiogram (TTE) to assess Left Ventricular Ejection Fraction (LVEF)",
+        "12-lead ECG and serum NT-proBNP biomarker assessment",
+        "Cardiology referral for guideline-directed medical therapy"
+      ]
+    },
+    "6": {
+      "class_id": 6,
+      "diagnosis_name": "Atelectasis (Lobar Collapse)",
+      "anatomical_region": "Subsegmental / Lobar Bronchial Airways",
+      "severity_grade": "Mild to Moderate",
+      "typical_causes": [
+        "Intraluminal airway obstruction by mucous plugs or endobronchial lesions",
+        "Extrinsic compression by pleural effusion or pneumothorax",
+        "Post-operative shallow breathing and surfactant depletion"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Post-obstructive bacterial pooling (Pseudomonas, Klebsiella)"],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Incentive spirometry, chest physiotherapy, and early ambulation",
+        "Diagnostic bronchoscopy if persistent mechanical obstruction is suspected",
+        "Consider follow-up high-resolution CT (HRCT)"
+      ]
+    },
+    "7": {
+      "class_id": 7,
+      "diagnosis_name": "Diabetic Retinopathy",
+      "anatomical_region": "Ocular Posterior Segment — Retinal Microvasculature & Macula",
+      "severity_grade": "Progressive Vision Loss Risk",
+      "typical_causes": [
+        "Chronic hyperglycemia causing retinal capillary pericyte apoptosis",
+        "Microaneurysm leakage, hard exudate formation, and retinal ischemia triggering VEGF upregulation"
+      ],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Optical Coherence Tomography (OCT) for diabetic macular edema (DME)",
+        "Fundus Fluorescein Angiography (FFA) to assess non-perfusion zones",
+        "Anti-VEGF intravitreal injection therapy and panretinal photocoagulation"
+      ]
+    },
+    "8": {
+      "class_id": 8,
+      "diagnosis_name": "Glaucomatous Optic Neuropathy",
+      "anatomical_region": "Optic Nerve Head / Lamina Cribrosa & Retinal Nerve Fiber Layer",
+      "severity_grade": "High / Irreversible Peripheral Visual Field Loss",
+      "typical_causes": [
+        "Elevated intraocular pressure (IOP) compromising optic nerve microcirculation",
+        "Trabecular meshwork outflow resistance in open/closed-angle glaucoma"
+      ],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Goldmann Applanation Tonometry (IOP measurement) and Pachymetry",
+        "Automated Humphrey Visual Field Perimetry",
+        "Topical prostaglandin analogs / beta-blockers and laser trabeculoplasty"
+      ]
+    },
+    "9": {
+      "class_id": 9,
+      "diagnosis_name": "Brain Glioma / Astrocytoma",
+      "anatomical_region": "Cerebral Hemispheres — Frontal/Temporal Glial Neuro-Parenchyma",
+      "severity_grade": "Critical Neurosurgical Pathology",
+      "typical_causes": [
+        "Malignant transformation of glial precursor cells (IDH1/2 mutation, 1p/19q codeletion)",
+        "Aberrant EGFR amplification and TP53 deregulation"
+      ],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Multi-parametric Brain MRI with Gadolinium contrast (T1-Gd, T2-FLAIR, DWI, Perfusion)",
+        "Neurosurgical stereotactic biopsy or maximal safe craniotomy resection",
+        "Molecular histopathology (IDH, MGMT promoter methylation status)"
+      ]
+    }
+  },
+  "veterinary": {
+    "0": {
+      "class_id": 0,
+      "diagnosis_name": "Veterinary Healthy / Unremarkable",
+      "anatomical_region": "Canine / Feline General Anatomy",
+      "severity_grade": "Normal",
+      "typical_causes": ["Normal physiological status in canine/feline imaging baseline"],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": ["Annual wellness veterinary examination and booster vaccinations"]
+    },
+    "1": {
+      "class_id": 1,
+      "diagnosis_name": "Canine Bacterial Bronchopneumonia",
+      "anatomical_region": "Canine Cranioventral Lung Lobes",
+      "severity_grade": "Severe",
+      "typical_causes": [
+        "Kennel cough complex progression",
+        "Aspiration of gastric contents during megaesophagus or anesthesia"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Bordetella bronchiseptica", "Streptococcus zooepidemicus", "Pasteurella multocida", "Escherichia coli"],
+        "viral": ["Canine Parainfluenza Virus", "Canine Adenovirus-2"],
+        "fungal": ["Blastomyces dermatitidis (endemic regions)"]
+      },
+      "recommended_followups": [
+        "Transtracheal wash (TTW) or bronchoalveolar lavage with culture and sensitivity",
+        "Broad-spectrum veterinary antimicrobials (e.g. amoxicillin-clavulanate + enrofloxacin)",
+        "Coupage, nebulization therapy, and serial thoracic radiographs"
+      ]
+    },
+    "2": {
+      "class_id": 2,
+      "diagnosis_name": "Feline Hypertrophic Cardiomyopathy (HCM)",
+      "anatomical_region": "Feline Left Ventricular Concentric Myocardium",
+      "severity_grade": "Critical / Thromboembolism Risk",
+      "typical_causes": [
+        "Genetic mutation in cardiac myosin-binding protein C (MYBPC3) in Ragdoll/Maine Coon breeds",
+        "Progressive diastolic dysfunction and left atrial enlargement"
+      ],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Feline Echocardiography (measuring LV wall thickness >= 6mm)",
+        "Clopidogrel antithrombotic prophylaxis to prevent aortic saddle thrombus",
+        "Serum feline NT-proBNP and blood pressure monitoring"
+      ]
+    },
+    "3": {
+      "class_id": 3,
+      "diagnosis_name": "Canine Osteosarcoma (Appendicular)",
+      "anatomical_region": "Canine Long Bones — Metaphyseal 'Away from Elbow, Towards Knee'",
+      "severity_grade": "Malignant / High Metastatic Index",
+      "typical_causes": [
+        "High bone turnover in large and giant dog breeds (Great Dane, Rottweiler, Irish Wolfhound)",
+        "Aggressive cortical lysis with periosteal 'sunburst' reaction"
+      ],
+      "common_pathogens": {
+        "bacterial": [],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "3-view thoracic radiographs or CT to rule out pulmonary micrometastases",
+        "Limb amputation or stereotactic radiosurgery with adjuvant carboplatin chemotherapy",
+        "Multimodal analgesia protocol (NSAIDs + Gabapentin)"
+      ]
+    },
+    "4": {
+      "class_id": 4,
+      "diagnosis_name": "Canine Gastric Dilatation-Volvulus (GDV)",
+      "anatomical_region": "Canine Abdomen — Gastric Compartment ('Double Bubble' Sign)",
+      "severity_grade": "Emergency Surgical Crisis",
+      "typical_causes": [
+        "Rapid post-prandial aerophagia and gastric distension with 180°-360° axial rotation",
+        "Deep-chested conformation impeding venous return via caudal vena cava"
+      ],
+      "common_pathogens": {
+        "bacterial": ["Secondary endotoxemia / bacterial translocation across ischemic gastric wall"],
+        "viral": [],
+        "fungal": []
+      },
+      "recommended_followups": [
+        "Immediate emergency trocharization/orogastric decompression and IV fluid resuscitation",
+        "Emergency exploratory celiotomy, gastric derotation, and prophylactic gastropexy",
+        "Continuous ECG monitoring for ventricular premature complexes (VPCs)"
+      ]
+    }
+  }
+}

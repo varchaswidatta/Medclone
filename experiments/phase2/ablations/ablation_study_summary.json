@@ -1,0 +1,249 @@
+{
+  "config_2_no_quality_encoder": {
+    "accuracy": 71.25,
+    "macro_f1": 62.53,
+    "binary_f1": 80.61,
+    "sensitivity": 97.95,
+    "specificity": 29.49,
+    "roc_auc": 85.24,
+    "total_samples": 400,
+    "confusion_matrix": [
+      [
+        46,
+        110
+      ],
+      [
+        5,
+        239
+      ]
+    ],
+    "routing_telemetry": {
+      "stage_1": {
+        "mean_alpha": 0.4983,
+        "std_alpha": 0.0009,
+        "mean_beta": 0.5017,
+        "std_beta": 0.0009,
+        "min_alpha": 0.4969,
+        "max_alpha": 0.5004,
+        "sum_check_passed": true
+      },
+      "stage_2": {
+        "mean_alpha": 0.499,
+        "std_alpha": 0.0007,
+        "mean_beta": 0.501,
+        "std_beta": 0.0007,
+        "min_alpha": 0.4978,
+        "max_alpha": 0.5007,
+        "sum_check_passed": true
+      },
+      "stage_3": {
+        "mean_alpha": 0.4994,
+        "std_alpha": 0.0013,
+        "mean_beta": 0.5006,
+        "std_beta": 0.0013,
+        "min_alpha": 0.4973,
+        "max_alpha": 0.5019,
+        "sum_check_passed": true
+      },
+      "stage_4": {
+        "mean_alpha": 0.5043,
+        "std_alpha": 0.0013,
+        "mean_beta": 0.4957,
+        "std_beta": 0.0013,
+        "min_alpha": 0.5017,
+        "max_alpha": 0.5064,
+        "sum_check_passed": true
+      }
+    }
+  },
+  "config_3_qe_cls_only": {
+    "accuracy": 64.5,
+    "macro_f1": 46.97,
+    "binary_f1": 77.46,
+    "sensitivity": 100.0,
+    "specificity": 8.97,
+    "roc_auc": 90.76,
+    "total_samples": 400,
+    "confusion_matrix": [
+      [
+        14,
+        142
+      ],
+      [
+        0,
+        244
+      ]
+    ],
+    "routing_telemetry": {
+      "stage_1": {
+        "mean_alpha": 0.4979,
+        "std_alpha": 0.0005,
+        "mean_beta": 0.5021,
+        "std_beta": 0.0005,
+        "min_alpha": 0.4965,
+        "max_alpha": 0.499,
+        "sum_check_passed": true
+      },
+      "stage_2": {
+        "mean_alpha": 0.5003,
+        "std_alpha": 0.0002,
+        "mean_beta": 0.4997,
+        "std_beta": 0.0002,
+        "min_alpha": 0.4993,
+        "max_alpha": 0.5006,
+        "sum_check_passed": true
+      },
+      "stage_3": {
+        "mean_alpha": 0.5005,
+        "std_alpha": 0.0003,
+        "mean_beta": 0.4995,
+        "std_beta": 0.0003,
+        "min_alpha": 0.4996,
+        "max_alpha": 0.5011,
+        "sum_check_passed": true
+      },
+      "stage_4": {
+        "mean_alpha": 0.4996,
+        "std_alpha": 0.0001,
+        "mean_beta": 0.5004,
+        "std_beta": 0.0001,
+        "min_alpha": 0.4994,
+        "max_alpha": 0.5002,
+        "sum_check_passed": true
+      }
+    }
+  },
+  "config_4_qe_entropy_only": {
+    "accuracy": 69.5,
+    "macro_f1": 57.89,
+    "binary_f1": 80.0,
+    "sensitivity": 100.0,
+    "specificity": 21.79,
+    "roc_auc": 90.9,
+    "total_samples": 400,
+    "confusion_matrix": [
+      [
+        34,
+        122
+      ],
+      [
+        0,
+        244
+      ]
+    ],
+    "routing_telemetry": {
+      "stage_1": {
+        "mean_alpha": 0.4982,
+        "std_alpha": 0.0012,
+        "mean_beta": 0.5018,
+        "std_beta": 0.0012,
+        "min_alpha": 0.4968,
+        "max_alpha": 0.5013,
+        "sum_check_passed": true
+      },
+      "stage_2": {
+        "mean_alpha": 0.4995,
+        "std_alpha": 0.0005,
+        "mean_beta": 0.5005,
+        "std_beta": 0.0005,
+        "min_alpha": 0.4984,
+        "max_alpha": 0.5006,
+        "sum_check_passed": true
+      },
+      "stage_3": {
+        "mean_alpha": 0.5022,
+        "std_alpha": 0.0004,
+        "mean_beta": 0.4978,
+        "std_beta": 0.0004,
+        "min_alpha": 0.5004,
+        "max_alpha": 0.5028,
+        "sum_check_passed": true
+      },
+      "stage_4": {
+        "mean_alpha": 0.4999,
+        "std_alpha": 0.0001,
+        "mean_beta": 0.5001,
+        "std_beta": 0.0001,
+        "min_alpha": 0.4994,
+        "max_alpha": 0.5,
+        "sum_check_passed": true
+      }
+    }
+  },
+  "config_1_static_baseline": {
+    "accuracy": 79.65,
+    "macro_f1": 75.72,
+    "binary_f1": 85.49,
+    "sensitivity": 95.9,
+    "specificity": 52.56,
+    "roc_auc": 89.29,
+    "total_samples": 624,
+    "confusion_matrix": [
+      [
+        123,
+        111
+      ],
+      [
+        16,
+        374
+      ]
+    ]
+  },
+  "config_5_full_proposed_model": {
+    "accuracy": 82.53,
+    "macro_f1": 79.7,
+    "binary_f1": 87.28,
+    "sensitivity": 95.9,
+    "specificity": 60.26,
+    "roc_auc": 89.96,
+    "total_samples": 624,
+    "confusion_matrix": [
+      [
+        141,
+        93
+      ],
+      [
+        16,
+        374
+      ]
+    ],
+    "routing_telemetry": {
+      "stage_1": {
+        "mean_alpha": 0.5012,
+        "std_alpha": 0.0007,
+        "mean_beta": 0.4988,
+        "std_beta": 0.0007,
+        "min_alpha": 0.4996,
+        "max_alpha": 0.5028,
+        "sum_check_passed": true
+      },
+      "stage_2": {
+        "mean_alpha": 0.5014,
+        "std_alpha": 0.0004,
+        "mean_beta": 0.4986,
+        "std_beta": 0.0004,
+        "min_alpha": 0.5007,
+        "max_alpha": 0.5025,
+        "sum_check_passed": true
+      },
+      "stage_3": {
+        "mean_alpha": 0.5049,
+        "std_alpha": 0.0009,
+        "mean_beta": 0.4951,
+        "std_beta": 0.0009,
+        "min_alpha": 0.5016,
+        "max_alpha": 0.5064,
+        "sum_check_passed": true
+      },
+      "stage_4": {
+        "mean_alpha": 0.5032,
+        "std_alpha": 0.0004,
+        "mean_beta": 0.4968,
+        "std_beta": 0.0004,
+        "min_alpha": 0.5022,
+        "max_alpha": 0.5038,
+        "sum_check_passed": true
+      }
+    }
+  }
+}

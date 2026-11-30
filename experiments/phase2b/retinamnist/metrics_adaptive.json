@@ -1,0 +1,246 @@
+{
+  "task": "single-label",
+  "accuracy": 55.5,
+  "macro_f1": 33.99,
+  "binary_f1": 33.99,
+  "per_class_f1": {
+    "class_0": 76.0,
+    "class_1": 11.43,
+    "class_2": 30.14,
+    "class_3": 52.38,
+    "class_4": 0.0
+  },
+  "sensitivity": 37.35,
+  "specificity": 0.0,
+  "roc_auc": 72.67,
+  "eval_loss": 0.0,
+  "total_samples": 200,
+  "confusion_matrix": [
+    [
+      76,
+      3,
+      7,
+      8,
+      0
+    ],
+    [
+      11,
+      2,
+      7,
+      7,
+      0
+    ],
+    [
+      14,
+      3,
+      11,
+      12,
+      0
+    ],
+    [
+      2,
+      0,
+      7,
+      22,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      4,
+      0
+    ]
+  ],
+  "routing_telemetry": {
+    "stage_1": {
+      "mean_alpha": 0.5004,
+      "std_alpha": 0.0001,
+      "median_alpha": 0.5004,
+      "min_alpha": 0.5001,
+      "max_alpha": 0.5007,
+      "mean_beta": 0.4996,
+      "std_beta": 0.0001,
+      "median_beta": 0.4996,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.5002,
+        "p25": 0.5003,
+        "p50": 0.5004,
+        "p75": 0.5005,
+        "p90": 0.5006
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    },
+    "stage_2": {
+      "mean_alpha": 0.4988,
+      "std_alpha": 0.0004,
+      "median_alpha": 0.4988,
+      "min_alpha": 0.498,
+      "max_alpha": 0.4997,
+      "mean_beta": 0.5012,
+      "std_beta": 0.0004,
+      "median_beta": 0.5012,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.4983,
+        "p25": 0.4985,
+        "p50": 0.4988,
+        "p75": 0.4991,
+        "p90": 0.4993
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    },
+    "stage_3": {
+      "mean_alpha": 0.5011,
+      "std_alpha": 0.0002,
+      "median_alpha": 0.5011,
+      "min_alpha": 0.5006,
+      "max_alpha": 0.5014,
+      "mean_beta": 0.4989,
+      "std_beta": 0.0002,
+      "median_beta": 0.4989,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.5009,
+        "p25": 0.501,
+        "p50": 0.5011,
+        "p75": 0.5012,
+        "p90": 0.5013
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    },
+    "stage_4": {
+      "mean_alpha": 0.5012,
+      "std_alpha": 0.0002,
+      "median_alpha": 0.5012,
+      "min_alpha": 0.5005,
+      "max_alpha": 0.5016,
+      "mean_beta": 0.4988,
+      "std_beta": 0.0002,
+      "median_beta": 0.4988,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.5009,
+        "p25": 0.501,
+        "p50": 0.5012,
+        "p75": 0.5013,
+        "p90": 0.5014
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    }
+  },
+  "router_telemetry": {
+    "stage_1": {
+      "mean_alpha": 0.5004,
+      "std_alpha": 0.0001,
+      "median_alpha": 0.5004,
+      "min_alpha": 0.5001,
+      "max_alpha": 0.5007,
+      "mean_beta": 0.4996,
+      "std_beta": 0.0001,
+      "median_beta": 0.4996,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.5002,
+        "p25": 0.5003,
+        "p50": 0.5004,
+        "p75": 0.5005,
+        "p90": 0.5006
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    },
+    "stage_2": {
+      "mean_alpha": 0.4988,
+      "std_alpha": 0.0004,
+      "median_alpha": 0.4988,
+      "min_alpha": 0.498,
+      "max_alpha": 0.4997,
+      "mean_beta": 0.5012,
+      "std_beta": 0.0004,
+      "median_beta": 0.5012,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.4983,
+        "p25": 0.4985,
+        "p50": 0.4988,
+        "p75": 0.4991,
+        "p90": 0.4993
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    },
+    "stage_3": {
+      "mean_alpha": 0.5011,
+      "std_alpha": 0.0002,
+      "median_alpha": 0.5011,
+      "min_alpha": 0.5006,
+      "max_alpha": 0.5014,
+      "mean_beta": 0.4989,
+      "std_beta": 0.0002,
+      "median_beta": 0.4989,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.5009,
+        "p25": 0.501,
+        "p50": 0.5011,
+        "p75": 0.5012,
+        "p90": 0.5013
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    },
+    "stage_4": {
+      "mean_alpha": 0.5012,
+      "std_alpha": 0.0002,
+      "median_alpha": 0.5012,
+      "min_alpha": 0.5005,
+      "max_alpha": 0.5016,
+      "mean_beta": 0.4988,
+      "std_beta": 0.0002,
+      "median_beta": 0.4988,
+      "routing_entropy": 0.6931,
+      "percentiles_alpha": {
+        "p10": 0.5009,
+        "p25": 0.501,
+        "p50": 0.5012,
+        "p75": 0.5013,
+        "p90": 0.5014
+      },
+      "frac_alpha_gt_0_6": 0.0,
+      "frac_alpha_gt_0_7": 0.0,
+      "frac_alpha_lt_0_4": 0.0,
+      "frac_alpha_lt_0_3": 0.0,
+      "sum_check_passed": true
+    }
+  },
+  "train_time_sec": 463.6,
+  "eval_time_sec": 19.4,
+  "checkpoint_path": "./checkpoints\\phase2b\\retinamnist\\medvitv2_adaptive_retinamnist_best.pth"
+}

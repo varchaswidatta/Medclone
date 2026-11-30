@@ -1,0 +1,51 @@
+{
+  "dataset": "chestmnist",
+  "quality_metrics": {
+    "clean_mean_laplacian_variance": 0.032918,
+    "degraded_mean_laplacian_variance": 0.032355,
+    "clean_mean_fft_hfer": 0.006194,
+    "degraded_mean_fft_hfer": 0.006205
+  },
+  "stage_shifts": {
+    "stage_1": {
+      "clean_mean_alpha": 0.4996,
+      "degraded_mean_alpha": 0.4996,
+      "mean_delta_alpha": 7e-06,
+      "std_delta_alpha": 6e-06,
+      "median_delta_alpha": 6e-06,
+      "pct_shifted_to_global": 15.0,
+      "min_delta_alpha": -5e-06,
+      "max_delta_alpha": 2.5e-05
+    },
+    "stage_2": {
+      "clean_mean_alpha": 0.5044,
+      "degraded_mean_alpha": 0.5044,
+      "mean_delta_alpha": 1.6e-05,
+      "std_delta_alpha": 9e-06,
+      "median_delta_alpha": 1.5e-05,
+      "pct_shifted_to_global": 2.5,
+      "min_delta_alpha": -6e-06,
+      "max_delta_alpha": 5.6e-05
+    },
+    "stage_3": {
+      "clean_mean_alpha": 0.4994,
+      "degraded_mean_alpha": 0.4994,
+      "mean_delta_alpha": 0.0,
+      "std_delta_alpha": 2e-06,
+      "median_delta_alpha": 0.0,
+      "pct_shifted_to_global": 48.5,
+      "min_delta_alpha": -5e-06,
+      "max_delta_alpha": 8e-06
+    },
+    "stage_4": {
+      "clean_mean_alpha": 0.4973,
+      "degraded_mean_alpha": 0.4973,
+      "mean_delta_alpha": 2e-06,
+      "std_delta_alpha": 2e-06,
+      "median_delta_alpha": 2e-06,
+      "pct_shifted_to_global": 18.5,
+      "min_delta_alpha": -5e-06,
+      "max_delta_alpha": 9e-06
+    }
+  }
+}

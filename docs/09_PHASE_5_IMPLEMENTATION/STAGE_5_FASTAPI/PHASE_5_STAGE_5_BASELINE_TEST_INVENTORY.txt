@@ -1,0 +1,131 @@
+================================================================================
+PHASE 5 STAGE 5 BASELINE TEST INVENTORY (101 TESTS)
+================================================================================
+Recovered from:
+- PHASE_5_STAGE_5_TEST_REPORT.md
+- PHASE_5_STAGE_5_COMPLETION_REPORT.md
+- tests/ (Historical ML, Legacy, Stages 1, 2, 3, 4, 3+4 Golden, 5, 5 Golden)
+================================================================================
+
+# 1. Historical ML Research Tests (33 tests)
+tests/test_ml_core.py::test_dina_lfp_forward
+tests/test_ml_core.py::test_kan_gfp_forward
+tests/test_ml_core.py::test_quality_encoder
+tests/test_ml_core.py::test_adaptive_router_weights_sum_to_one
+tests/test_ml_core.py::test_full_medvitv2_forward
+tests/test_ml_core.py::test_synthetic_blur_generator
+tests/test_ml_core.py::test_composite_loss
+tests/test_phase1_pipeline.py::test_generic_classification_head
+tests/test_phase1_pipeline.py::test_medmnist_dataset_loader
+tests/test_phase1_pipeline.py::test_medmnist_twin_batch_loader
+tests/test_phase1_pipeline.py::test_model_a_baseline_forward
+tests/test_phase1_pipeline.py::test_model_d_adaptive_forward_and_routing
+tests/test_phase1_pipeline.py::test_evaluator_metrics_computation
+tests/test_phase1_pipeline.py::test_checkpoint_save_and_load
+tests/test_phase2_experiments.py::test_router_diagnostic_gradient_flow
+tests/test_phase2_experiments.py::test_entropy_regularization_dynamics
+tests/test_phase2_experiments.py::test_quality_encoder_physical_features
+tests/test_phase2_experiments.py::test_multi_dataset_dispatchers
+tests/test_phase2_experiments.py::test_ablation_model_architectures
+tests/test_phase2_experiments.py::test_multibranch_gradcam_heatmaps
+tests/test_phase2b_experiments.py::test_chestmnist_multilabel_loader
+tests/test_phase2b_experiments.py::test_retinamnist_and_pathmnist_loaders
+tests/test_phase2b_experiments.py::test_model_forward_dimensions_and_routing_invariants
+tests/test_phase2b_experiments.py::test_multilabel_composite_loss
+tests/test_phase2b_experiments.py::test_evaluator_multilabel_metrics
+tests/test_phase2b_experiments.py::test_evaluator_multiclass_metrics
+tests/test_veterinary_experiments.py::test_veterinary_dataset_loader
+tests/test_veterinary_experiments.py::test_veterinary_twin_loader
+tests/test_veterinary_experiments.py::test_model_a_baseline_veterinary_forward
+tests/test_veterinary_experiments.py::test_model_d_adaptive_veterinary_forward_and_routing
+tests/test_veterinary_experiments.py::test_domain_agnostic_integrity
+tests/test_veterinary_experiments.py::test_veterinary_composite_loss
+tests/test_veterinary_experiments.py::test_veterinary_evaluator_metrics
+
+# 2. Legacy Endpoints & Ingestion Tests (10 tests)
+tests/test_api.py::test_api_health
+tests/test_api.py::test_api_samples
+tests/test_api.py::test_api_benchmark_stats
+tests/test_api.py::test_api_analyze_sample
+tests/test_api.py::test_api_analyze_with_blur
+tests/test_api.py::test_api_generate_pdf_report
+tests/test_doctor_workflow.py::test_database_case_ingestion_and_audit
+tests/test_doctor_workflow.py::test_email_dispatch_simulation
+tests/test_ingestion.py::test_standard_image_ingestion
+tests/test_ingestion.py::test_knowledge_base_lookup
+
+# 3. Stage 1: Storage & Relational Database Foundation (9 tests)
+tests/test_stage1_storage_db.py::test_database_all_ten_tables_exist
+tests/test_stage1_storage_db.py::test_uuid_generation_and_uniqueness
+tests/test_stage1_storage_db.py::test_timezone_aware_timestamps
+tests/test_stage1_storage_db.py::test_complete_relational_case_lifecycle
+tests/test_stage1_storage_db.py::test_foreign_key_cascades
+tests/test_stage1_storage_db.py::test_storage_directory_initialization
+tests/test_stage1_storage_db.py::test_storage_save_read_delete_and_hashing
+tests/test_stage1_storage_db.py::test_storage_path_traversal_prevention
+tests/test_stage1_storage_db.py::test_storage_temporary_cleanup
+
+# 4. Stage 2: Frozen ML Inference Service & Checkpoint Binding (13 tests)
+tests/test_stage2_inference_service.py::test_checkpoint_registry_all_benchmarks_exist
+tests/test_stage2_inference_service.py::test_flagship_checkpoint_sha256_verification
+tests/test_stage2_inference_service.py::test_checkpoint_hash_mismatch_rejection
+tests/test_stage2_inference_service.py::test_missing_checkpoint_rejection
+tests/test_stage2_inference_service.py::test_inference_flagship_output_schema
+tests/test_stage2_inference_service.py::test_routing_simplex_constraint_across_all_stages
+tests/test_stage2_inference_service.py::test_quality_telemetry_extraction
+tests/test_stage2_inference_service.py::test_reject_invalid_spatial_dimensions
+tests/test_stage2_inference_service.py::test_reject_invalid_channel_counts
+tests/test_stage2_inference_service.py::test_reject_invalid_dtype
+tests/test_stage2_inference_service.py::test_model_weight_immutability
+tests/test_stage2_inference_service.py::test_direct_research_vs_adapter_equivalence
+tests/test_stage2_inference_service.py::test_multiclass_and_multilabel_dispatch
+
+# 5. Stage 3: Medical Image Ingestion & Canonical Preprocessing (15 tests)
+tests/test_stage3_ingestion.py::test_raster_loader_png_rgb
+tests/test_stage3_ingestion.py::test_raster_loader_png_grayscale
+tests/test_stage3_ingestion.py::test_raster_loader_rgba_transparency_handling
+tests/test_stage3_ingestion.py::test_raster_loader_jpeg_and_tiff
+tests/test_stage3_ingestion.py::test_dicom_loader_monochrome2_with_windowing
+tests/test_stage3_ingestion.py::test_dicom_loader_monochrome1_inversion
+tests/test_stage3_ingestion.py::test_dicom_loader_rejects_missing_pixels
+tests/test_stage3_ingestion.py::test_nifti_loader_middle_slice
+tests/test_stage3_ingestion.py::test_nifti_loader_max_variance_slice
+tests/test_stage3_ingestion.py::test_canonical_preprocessor_output_contract
+tests/test_stage3_ingestion.py::test_security_oversized_file_rejection
+tests/test_stage3_ingestion.py::test_security_empty_file_rejection
+tests/test_stage3_ingestion.py::test_security_unsupported_format_rejection
+tests/test_stage3_ingestion.py::test_ingestion_pipeline_end_to_end
+tests/test_stage3_ingestion.py::test_ingestion_pipeline_db_persistence
+
+# 6. Stage 4: Multi-Branch Grad-CAM Explainability (8 tests)
+tests/test_stage4_explainability.py::test_gradcam_service_three_branches_output
+tests/test_stage4_explainability.py::test_gradcam_explicit_target_class
+tests/test_stage4_explainability.py::test_gradcam_invalid_target_class_rejection
+tests/test_stage4_explainability.py::test_gradcam_multilabel_chestmnist
+tests/test_stage4_explainability.py::test_gradcam_model_weight_immutability
+tests/test_stage4_explainability.py::test_gradcam_gradient_teardown_and_eval_preservation
+tests/test_stage4_explainability.py::test_quad_cam_generator_composite_rendering
+tests/test_stage4_explainability.py::test_explainability_pipeline_storage_and_database
+
+# 7. Stages 3+4: Ingestion to Quad-CAM Golden Integration (1 test)
+tests/test_stages3_4_golden.py::test_golden_end_to_end_pipeline_lifecycle
+
+# 8. Stage 5: FastAPI Application Gateway & Workflow Endpoints (11 tests)
+tests/test_stage5_api.py::test_health_endpoints
+tests/test_stage5_api.py::test_authentication_workflow
+tests/test_stage5_api.py::test_case_management_workflow
+tests/test_stage5_api.py::test_upload_security_and_formats
+tests/test_stage5_api.py::test_ml_prediction_and_telemetry
+tests/test_stage5_api.py::test_explainability_and_artifacts
+tests/test_stage5_api.py::test_doctor_feedback_submission
+tests/test_stage5_api.py::test_model_registry_discovery
+tests/test_stage5_api.py::test_audit_trail_logging
+tests/test_stage5_api.py::test_stability_and_parameter_immutability
+tests/test_stage5_api.py::test_correlation_id_and_sanitized_errors
+
+# 9. Stage 5: End-to-End Golden Clinical Workflow (1 test)
+tests/test_stage5_api_golden.py::test_api_golden_workflow_end_to_end
+
+================================================================================
+STAGE 5 BASELINE TOTAL: 101 TESTS (15 FILES)
+================================================================================
